@@ -24,16 +24,6 @@ Total: **2,226** lines of code across **63** files in the top 5 languages.
 | Makefile | 87 | 0 | 26 | 2 |
 | Dockerfile | 69 | 8 | 20 | 2 |
 
-## OpenSSF Scorecard
-
-Overall score: **2.4 / 10**
-
-Lowest-scoring checks:
-
-- **Maintained** (0/10) — 0 commit(s) and 0 issue activity found in the last 90 days -- score normalized to 0
-- **Code-Review** (0/10) — Found 1/20 approved changesets -- score normalized to 0
-- **Packaging** (-1/10) — packaging workflow not detected
-
 ## Source
 
 - **Upstream**: <https://github.com/slok/kube-code-generator>
@@ -56,12 +46,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-11-01 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-02 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-04 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-05 | 1 | 1 | 0 | 0 | 0 | 1 |
-| last720d | 2025-01-10 | 6 | 9 | 0 | 0 | 1 | 24 |
+| 30d | 2026-12-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-02 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-03 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-05 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-06 | 1 | 1 | 0 | 0 | 0 | 1 |
+| last720d | 2025-01-11 | 6 | 9 | 0 | 0 | 1 | 24 |
 
 ## Improve this data
 
@@ -72,4 +62,4 @@ Install metadata for kube-code-generator lives in the [x-cmd/install](https://gi
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T06:54:04Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T07:17:53Z._
